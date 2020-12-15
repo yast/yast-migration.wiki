@@ -15,7 +15,8 @@ YaST should upgrade the system to the same system as on the booted medium, e.g. 
 The relevant log message:
 
 ```
-[Ruby] registration/registration.rb:191 Offline migration for: #<OpenStruct arch="x86_64", identifier="SLES", version="15.2", release_type=nil>.
+[Ruby] registration/registration.rb:191 Offline migration for: #<OpenStruct arch="x86_64",
+identifier="SLES", version="15.2", release_type=nil>.
 ```
 
 In this case the system will be upgraded to SLES-15-SP2.
