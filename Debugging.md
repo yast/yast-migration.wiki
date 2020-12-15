@@ -4,7 +4,7 @@ This page contains hints how to debug some common migration problems.
 
 ## Offline Migration via SCC/SMT
 
-Note: "offline" means the system state, the system is booted using the installation medium (installation/upograde), "online" means the system is normally working (running system).
+:information_source: *Note: "offline" means the system state, the system is booted using the installation medium (installation/upgrade), "online" means the system is normally working (running system).*
 
 ### Things to Check
 
