@@ -23,7 +23,7 @@ In this case the system will be upgraded to SLES-15-SP2.
 
 #### Possible Migrations
 
-YaST sends the target system to SCC/SMT and expect a list of possible migration paths. Usually there is just one possible migration, but in some cases it is possible to select from more, usually there are some differences in the add-ons. Example: "SLES + SUSE Manager 4.1" or "SLES + SUSE Manager 4.2 (BETA)".
+YaST sends the target system to SCC/SMT and expects a list of possible migration paths. Usually there is just one possible migration, but in some cases it is possible to select from more, usually there are some differences in the add-ons. Example: "SLES + SUSE Manager 4.1" or "SLES + SUSE Manager 4.2 (BETA)".
 
 The relevant log message:
 
@@ -44,5 +44,6 @@ When the registration server returns an empty list
 then YaST displays an error popup "No migration product found". With empty list YaST cannot do much.
 
 - When migrating via SCC then reassign the bug to the SCC team (use the "SUSE Customer Center (SCC)" component in bugzilla). 
-  - In Alpha/Beta phase make sure to use the [testing registration keys](https://confluence.suse.com/display/YAST/Registration+Codes) or Beta keys - the production keys used by customers are not allowed to migrate to Alpha/Beta products
-- When migrating via SMR/RMT make sure the target products are mirrored and available for migration (ask the bug reporter), if they are then reassign to the SMT/RMT team
+
+  In Alpha/Beta phase make sure to use the [testing registration keys](https://confluence.suse.com/display/YAST/Registration+Codes) or Beta keys - the production keys used by customers are not allowed to migrate to Alpha/Beta products.
+- When migrating via SMR/RMT make sure the target products are mirrored and available for migration (ask the bug reporter), if they are then reassign to the SMT/RMT team.
