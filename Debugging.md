@@ -28,7 +28,9 @@ YaST sends the target system to SCC/SMT and expect a list of possible migration 
 The relevant log message:
 
 ```
-[Ruby] registration/registration.rb:199 Received possible migrations paths: [[#<OpenStruct product_type="base", version="15.2", product_class="7261", arch="x86_64", identifier="SLES", product_orig="SLES", shortname="SLES15-SP2", ...]]
+[Ruby] registration/registration.rb:199 Received possible migrations paths: [[#<OpenStruct
+product_type="base", version="15.2", product_class="7261", arch="x86_64", identifier="SLES",
+product_orig="SLES", shortname="SLES15-SP2", ...]]
 ```
 
 ##### No Migration Found
