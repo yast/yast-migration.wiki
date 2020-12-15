@@ -35,7 +35,14 @@ product_orig="SLES", shortname="SLES15-SP2", ...]]
 
 ##### No Migration Found
 
+When the registration server returns an empty list 
 
 ```
 [Ruby] registration/registration.rb:199 Received possible migrations paths: []
 ```
+
+then YaST displays an error popup "No migration product found". With empty list YaST cannot do much.
+
+- When migrating via SCC then reassign the bug to the SCC team (use the "SUSE Customer Center (SCC)" component in bugzilla). 
+  - In Alpha/Beta phase make sure to use the [testing registration keys](https://confluence.suse.com/display/YAST/Registration+Codes) or Beta keys - the production keys used by customers are not allowed to migrate to Alpha/Beta products
+- When migrating via SMR/RMT make sure the target products are mirrored and available for migration (ask the bug reporter), if they are then reassign to the SMT/RMT team
